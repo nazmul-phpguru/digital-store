@@ -1,0 +1,8 @@
+{
+  "name": "Remix CodeMarket Digital Store",
+  "description": "Premium ThemeForest-style digital products store for PHP scripts, WordPress themes \u0026 plugins, PrestaShop modules, templates, and developer tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /config/
+Disallow: /database/
+Disallow: /api/
+
+Sitemap: https://codemarket.example.com/sitemap.xml
